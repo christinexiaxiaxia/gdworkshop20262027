@@ -435,6 +435,11 @@ iframe {
 	margin: 0rem auto 0 auto;
 }
 
+li > iframe {
+	height: 40vh;
+	margin-top: 1rem;
+}
+
 button {
 	width: fit-content;
 	margin: auto;
