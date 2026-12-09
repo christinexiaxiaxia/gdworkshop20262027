@@ -21,6 +21,7 @@ function startTimer() {
       clearInterval(timerInterval);
       document.getElementById('countdownDisplay').innerHTML = "Time is up!";
       applause.play();
+      $('#countdownDisplay').css({'font-size':'20vw','line-height':'14vw','word-spacing':'-2.5vw'});
     }
   }, 1000);
 }
@@ -47,5 +48,6 @@ $('button').on('click', function (){
   startTimer();
   $('body').removeClass('red-animation')
   $('#countdownDisplay').removeClass('flash-animation')
+  $('#countdownDisplay').css({'font-size':'30vw','line-height':'20vw','word-spacing':'-4vw'});
   // applause.stop();
 })

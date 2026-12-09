@@ -84,6 +84,7 @@ p {
   line-height: 20vw;
   text-align: center;
   vertical-align: center;
+  word-spacing: -4vw;
 
   color: white;
 }
