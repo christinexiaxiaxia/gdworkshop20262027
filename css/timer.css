@@ -1,0 +1,151 @@
+@font-face {
+  font-family: "Tiny100";
+  src: url("../fonts/TINY5x3-100.woff");
+}
+
+@font-face {
+  font-family: "Tiny120";
+  src: url("../fonts/TINY5x3-120.woff");
+}
+
+
+
+@-webkit-keyframes red {
+  0% {
+    background-color: rgb(0, 0, 0);
+  }
+  100% {
+    background-color: rgb(255, 0, 0);
+  }
+}
+
+@-webkit-keyframes flash {
+  0% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.red-animation {
+  animation: red linear 60s forwards;
+}
+
+.flash-animation {
+  animation: flash linear 1s infinite;
+}
+
+.hidden {
+  display: none;
+}
+
+
+
+
+html {
+  font-size: 11px;
+}
+
+body {
+  background: black;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 8rem;
+
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+}
+
+p {
+  color: white;
+}
+
+#countdownDisplay {
+  height: fit-content;
+  margin: 0;
+
+  font-family: serif;
+  font-size: 30vw;
+  line-height: 20vw;
+  text-align: center;
+  vertical-align: center;
+
+  color: white;
+}
+
+.inputContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  column-gap: 0.75rem;
+}
+
+button {
+  padding: 0.8rem 2.5rem 0.2rem 2.5rem;
+  border-radius: 50%;
+
+  font-family: Tiny100;
+  font-size: 2rem;
+
+  color: white;
+  background: none;
+  border: 1px white dashed;
+
+  cursor: pointer;
+}
+
+button:hover {
+  border: 1px white solid;
+}
+
+input {
+  width: 4rem;
+  height: 2rem;
+  padding: 0 0 0.25rem 0;
+
+  font-family: serif;
+  font-size: 2rem;
+  text-align: center;
+
+  background: none;
+  color: white;
+  border: 0;
+  border-bottom: 1px white solid;
+} 
+
+input::placeholder {
+  color: white;
+}
+
+input:focus {
+  outline: 0;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  -moz-appearance: textfield;
+
+  opacity: 1;
+}
+
+.inputText {
+  font-family: Tiny100;
+  font-size: 2rem;
+  padding-top: 0.5rem;
+}
