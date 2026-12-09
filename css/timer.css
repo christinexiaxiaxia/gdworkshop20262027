@@ -54,7 +54,7 @@ html {
 }
 
 body {
-  background: black;
+  /*background: black;*/
   margin: 0;
 }
 
@@ -113,6 +113,10 @@ button {
 
 button:hover {
   border: 1px white solid;
+}
+
+button:focus {
+  outline: 0;
 }
 
 input {

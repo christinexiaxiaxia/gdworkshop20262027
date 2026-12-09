@@ -5,6 +5,8 @@
 let timerInterval;
 var applause = new Audio('applause.mp3');
 
+$('body').css({'background':'rgb(0,0,0)'});
+
 function startTimer() {
   let timeRemaining = document.getElementById("minutesInput").value * 60;
 
@@ -23,6 +25,7 @@ function startTimer() {
       applause.play();
       $('#countdownDisplay').css({'font-size':'20vw','line-height':'14vw','word-spacing':'-2.5vw'});
     }
+
   }, 1000);
 }
 
@@ -34,8 +37,12 @@ function updateDisplay(time) {
   if(seconds < 10){seconds = "0" + seconds;}
 
   if (time <= 120) {
-    $('body').addClass('red-animation')
+    // $('body').addClass('red-animation')
+    // $('body').css({'background': 'rgb(' + (255 - (time * 1.625) + 60) + ',0,0)'});
   }
+
+  $('body').css({'background': 'rgb(' + (255 - (time * 2.125) + 60) + ',0,0)'});
+
 
   if (time <= 30) {
     $('#countdownDisplay').addClass('flash-animation')
