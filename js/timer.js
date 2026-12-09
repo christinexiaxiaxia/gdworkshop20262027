@@ -9,6 +9,7 @@ $('body').css({'background':'rgb(0,0,0)'});
 
 function startTimer() {
   let timeRemaining = document.getElementById("minutesInput").value * 60;
+  // let timeRemaining = document.getElementById("countdownDisplay").value * 60;
 
   updateDisplay(timeRemaining);
 
