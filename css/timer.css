@@ -87,6 +87,8 @@ p {
   word-spacing: -4vw;
 
   color: white;
+
+  cursor: default;
 }
 
 .inputContainer {
